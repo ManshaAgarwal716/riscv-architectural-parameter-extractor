@@ -1,0 +1,25 @@
+parameters:
+- name: csr[11:0]
+  description: 12-bit encoding space for CSRs
+  type: integer
+  constraints:
+  - 12-bit wide
+  - up to 4,096 CSRs
+- name: csr[11:8]
+  description: upper 4 bits of CSR address for read and write accessibility
+  type: integer
+  constraints:
+  - 4-bit wide
+  - encodes read and write accessibility according to privilege level
+- name: csr[11:10]
+  description: top two bits indicating read/write or read-only accessibility
+  type: integer
+  constraints:
+  - 2-bit wide
+  - 00, 01, or 10 for read/write, 11 for read-only
+- name: csr[9:8]
+  description: lowest privilege level that can access the CSR
+  type: integer
+  constraints:
+  - 2-bit wide
+  - encodes lowest privilege level for CSR access

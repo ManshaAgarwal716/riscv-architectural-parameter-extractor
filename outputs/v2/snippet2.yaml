@@ -1,0 +1,17 @@
+parameters:
+- name: csr[11:0]
+  description: CSR address encoding space
+  type: integer
+  constraints: []
+- name: csr[11:8]
+  description: Read and write accessibility encoding
+  type: integer
+  constraints: []
+- name: csr[11:10]
+  description: Read/write or read-only indicator
+  type: integer
+  constraints: []
+- name: csr[9:8]
+  description: Lowest privilege level encoder
+  type: integer
+  constraints: []

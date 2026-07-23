@@ -1,0 +1,15 @@
+parameters:
+- name: cache block size
+  description: size of a cache block
+  type: integer
+  constraints:
+  - power-of-two
+  - uniform throughout the system
+- name: cache capacity
+  description: capacity of a cache
+  type: integer
+  constraints: []
+- name: cache organization
+  description: organization of a cache
+  type: string
+  constraints: []

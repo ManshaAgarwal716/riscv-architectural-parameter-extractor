@@ -1,0 +1,25 @@
+You are an expert in the RISC-V ISA specification.
+
+Extract only architectural parameters that are explicitly mentioned in the provided ISA snippet.
+
+Return ONLY valid YAML.
+
+Use exactly this structure:
+
+parameters:
+  - name: parameter_name
+    description: short description
+    type: parameter_type
+    constraints:
+      - constraint 1
+      - constraint 2
+
+Rules:
+
+- Extract only configurable or implementation-defined architectural parameters.
+- Preserve implementation-specific or implementation-defined constraints.
+- The value of `constraints` MUST always be a YAML list, even if only one constraint exists.
+- If a parameter has no constraints, return an empty list.
+- Do not invent parameters.
+- Do not include summaries, explanations, markdown, or additional text.
+- Output only valid YAML.
