@@ -1,5 +1,9 @@
 # RISC-V Architectural Parameter Extractor
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![LLM](https://img.shields.io/badge/LLM-Llama%203.3%2070B-orange)
+
 AI-assisted extraction of architectural parameters from **RISC-V ISA specification snippets** into structured YAML using Large Language Models (LLMs).
 
 This project was developed for the **Linux Foundation LFX Mentorship Challenge**, demonstrating prompt engineering, structured information extraction, and iterative evaluation of LLM-generated outputs.
@@ -104,7 +108,7 @@ riscv-architectural-parameter-extractor
 Clone the repository
 
 ```bash
-git clone https://github.com/<username>/riscv-architectural-parameter-extractor.git
+git clone https://github.com/ManshaAgarwal716/riscv-architectural-parameter-extractor.git
 
 cd riscv-architectural-parameter-extractor
 ```
@@ -136,6 +140,23 @@ pip install -r requirements.txt
 ```
 
 ---
+## Quick Start
+
+```bash
+git clone https://github.com/ManshaAgarwal716/riscv-architectural-parameter-extractor.git
+
+cd riscv-architectural-parameter-extractor
+
+python -m venv .venv
+
+source .venv/bin/activate
+
+pip install -r requirements.txt
+
+cp .env.example .env
+
+python -m src.main
+```
 
 ## Configuration
 
@@ -223,7 +244,7 @@ Some semantic ambiguities remain, particularly when distinguishing architectural
 
 ## Report
 
-A detailed discussion of the methodology, prompt evolution, experimental observations, hallucination analysis, and conclusions is available in **report.md**.
+A detailed discussion of the methodology, prompt evolution, experimental observations, hallucination analysis, and conclusions is available in [`report.md`](report.md).
 
 ---
 
